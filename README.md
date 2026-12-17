@@ -83,4 +83,4 @@ Python · C++ · ROS Noetic · Gazebo 11 · Flask · SQLite · GitHub Actions
 
 ---
 
-Built by [Mansur](https://github.com/huzayf41). © 2026, all rights reserved.
+Built by [Mansur](https://github.com/mansur-sobirjonov). © 2026, all rights reserved.
